@@ -1,7 +1,9 @@
 # World's Worst Guard Dog: The Snack Heist
 
-![rank](https://make.fun/badge/zalana28/guard-dog-heist-entry/rank.svg)
-![reward](https://make.fun/badge/zalana28/guard-dog-heist-entry/reward.svg)
+[![make.fun bounty](https://make.fun/badge/u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a.svg)](https://make.fun/bounty/u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a)
+![rank](https://make.fun/badge/u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a/zalana28/guard-dog-heist-entry/rank.svg)
+![reward](https://make.fun/badge/u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a/zalana28/guard-dog-heist-entry/reward.svg)
+
 
 Bounty: https://make.fun/bounty/u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a
 
