@@ -23,10 +23,18 @@ The gag has to read with zero words, so the staging does all the work:
   teal kitchen cabinets above and below, hanging utensils, warm cream
   tile wall. Flat cartoon style, bold warm-brown outlines, warm palette.
 
-Original characters, drawn entirely with Pillow shapes (ellipses,
-polygons, thick polylines, rotated-ellipse layers) at 2× and downscaled
-with Lanczos for smooth edges. No text, captions, speech bubbles, or
-lettering anywhere in the image.
+Original characters, drawn entirely with vector shapes (ellipses,
+polygons, thick polylines, rotated ellipses) at 2× and box-downscaled
+for smooth edges. No text, captions, speech bubbles, or lettering
+anywhere in the image.
+
+**Stdlib fix (2026-12-20):** the first submission's dev grade failed
+because the sandbox python3.13 has no Pillow. `main.py` was rewritten
+stdlib-only (`math`, `os`, `struct`, `zlib`): it carries its own
+scanline-span rasterizer (ellipse / rounded-rect / polygon fills,
+thick polylines from quads + joint discs, arcs, rotated ellipses) and
+its own PNG encoder (zlib + CRC chunks). Same scene, coordinates, and
+palette as the Pillow version; renders in ~1.7s.
 
 ## Output specs
 
@@ -34,9 +42,9 @@ lettering anywhere in the image.
   byte-identical to program output)
 - Dimensions: 1024×1024 px
 - Format: PNG (RGB)
-- Size: 308,089 bytes (~0.29 MiB, under the 1 MiB cap)
+- Size: 54,889 bytes (~0.05 MiB, under the 1 MiB cap)
 - Deterministic: no randomness; verified byte-identical across reruns
-  (md5 `02b9b623ff1b6e2e262224372e557c86`)
+  (md5 `71eaef43387f2ca7776cecd9e5b27afc`)
 
 ## Competition
 
